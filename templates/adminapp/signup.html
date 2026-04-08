@@ -1,0 +1,16 @@
+{% extends 'navbar/adminnavbar.html' %}
+{% load static %}
+
+{% block body %}
+
+<h2>Signup Form</h2>
+
+<form method="POST" action="{% url 'signup' %}">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="btn btn-success">Register</button>
+</form>
+
+{% endblock %}
